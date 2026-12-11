@@ -1,0 +1,220 @@
+{
+  "brand": {
+    "name": "Dupal Wood Suppliers",
+    "legalName": "Dupal Wood Suppliers Industries Co. Ltd.",
+    "tagline": "Building Dreams Together"
+  },
+  "contact": {
+    "phoneDisplay": "+256 752 091 870",
+    "phoneDigits": "256752091870",
+    "whatsappPrimaryDisplay": "+256 705 745 137",
+    "whatsappPrimaryDigits": "256705745137",
+    "whatsappSecondaryDisplay": "+256 746 214 848",
+    "whatsappSecondaryDigits": "256746214848",
+    "whatsappInternationalDisplay": "+971 55 529 6756",
+    "whatsappInternationalDigits": "971555296756",
+    "email": "Dupalwood9@gmail.com",
+    "addressLine": "Bwaise, Kampala, Uganda",
+    "mapsEmbedQuery": "Bwaise, Kampala, Uganda",
+    "businessHours": "[Placeholder — business operating hours not yet provided. Update this text in the CMS under Site Content → Contact information.]"
+  },
+  "currencies": [
+    {
+      "code": "UGX",
+      "label": "UGX · Uganda Shillings",
+      "ugxPerUnit": 1
+    },
+    {
+      "code": "USD",
+      "label": "USD · US Dollars",
+      "ugxPerUnit": 3700
+    },
+    {
+      "code": "AED",
+      "label": "AED · UAE Dirham",
+      "ugxPerUnit": 1008
+    }
+  ],
+  "priceList": {
+    "lastUpdated": "2025-12-09",
+    "title": "Official Product Price List",
+    "intro": "Wholesale and retail prices are shown in Ugandan Shillings (UGX), per piece. Approximate converted values in other currencies are for guidance only — the final quotation is always confirmed by our team.",
+    "orderNote": "Prices are per piece. Confirm current stock and delivery with our team before ordering."
+  },
+  "home": {
+    "heroBadge": "Kampala, Uganda",
+    "heroTitle": "Quality Wood Products You Can Trust",
+    "heroCategories": "Doors • Windows • Plywood • Timber • MDF • Furniture",
+    "heroDescription": "Dupal Wood Suppliers Industries Co. Ltd. supplies plywood, marine boards, block boards and decorative boards from Bwaise, Kampala — to customers across Uganda and around the world. Wholesale and retail, with delivery solutions for your orders.",
+    "heroImage": "/images/home/hero.jpg",
+    "showroomImage": "/images/home/showroom.jpg",
+    "stats": [
+      {
+        "value": "15+",
+        "label": "Board product lines"
+      },
+      {
+        "value": "24",
+        "label": "Decorative finish colours"
+      },
+      {
+        "value": "4",
+        "label": "Core board categories"
+      },
+      {
+        "value": "Local & Intl",
+        "label": "Supply and delivery arrangements"
+      }
+    ],
+    "whyChooseUs": [
+      {
+        "icon": "badge-check",
+        "title": "Quality You Can Trust",
+        "text": "From moisture-resistant marine boards to solid-core block boards, every product line is chosen for demanding construction and furniture work."
+      },
+      {
+        "icon": "handshake",
+        "title": "Wholesale & Retail",
+        "text": "Competitive per-piece pricing whether you buy a single sheet for home use or full volumes for site and workshop projects."
+      },
+      {
+        "icon": "truck",
+        "title": "Delivery Arranged",
+        "text": "Local delivery in Kampala and across Uganda, plus international shipping arrangements — each confirmed with you before payment."
+      },
+      {
+        "icon": "message-circle",
+        "title": "Real People on WhatsApp",
+        "text": "Every enquiry is answered by our own team. Ask about stock, finishes, sizes and delivery — and get a direct answer."
+      }
+    ],
+    "international": {
+      "title": "From Kampala to the World",
+      "text": "Dupal Wood Suppliers is based in Bwaise, Kampala — and our boards reach beyond Uganda. International supply, including shipments to the UAE, is arranged directly with our team so that every detail is confirmed before your goods move.",
+      "bullets": [
+        "Local delivery across Kampala and Uganda",
+        "International shipping arranged per order — including the UAE",
+        "Quantities, destination, packaging and freight quotation confirmed individually",
+        "Charges and delivery times confirmed before payment"
+      ],
+      "image": "/images/home/international.jpg"
+    },
+    "quality": {
+      "title": "Quality & Reliability, Confirmed Before You Pay",
+      "text": "Wood is a natural material and stock changes — so we confirm everything with you personally before an order is finalised. That is how we build lasting trust with builders, carpenters and businesses.",
+      "points": [
+        {
+          "title": "Check what you order",
+          "text": "Confirm current stock, board grades and decorative finishes with our team before ordering."
+        },
+        {
+          "title": "Prices per piece, clearly listed",
+          "text": "Our official price list is published and kept up to date — no surprises when you order."
+        },
+        {
+          "title": "Finish chosen by you",
+          "text": "Pick from our 24-colour decorative finish range and attach your choice to the order."
+        }
+      ],
+      "image": "/images/home/quality.jpg"
+    },
+    "cta": {
+      "ctaTitle": "Ready to build with quality boards?",
+      "ctaText": "Message our team on WhatsApp for availability, pricing and delivery — or browse the full catalogue and official price list first."
+    }
+  },
+  "about": {
+    "title": "About Dupal Wood Suppliers",
+    "intro": [
+      "Dupal Wood Suppliers Industries Co. Ltd. is a wood and board supply company based in Bwaise, Kampala, Uganda. We supply quality boards to wholesale and retail customers — from carpenters and furniture makers to construction sites and businesses across Uganda and beyond.",
+      "Our range covers the boards that builders reach for every day: ordinary plywood from 3mm to 24mm, moisture-resistant marine boards, solid-core block boards and decorative boards in a wide range of finishes. Alongside boards, our supply lines include doors, windows, timber, MDF and furniture."
+    ],
+    "specializations": [
+      {
+        "title": "Plywood & Engineered Boards",
+        "text": "Ordinary plywood in 3mm, 6mm, 9mm, 12mm, 15mm, 18mm and 24mm — the everyday workhorse for furniture, partitions and interior construction."
+      },
+      {
+        "title": "Marine Boards",
+        "text": "Moisture-resistant marine board grades for humid conditions and demanding joinery, in 12mm, 15mm and 18mm."
+      },
+      {
+        "title": "Block Boards",
+        "text": "Solid timber core block boards in 18mm and 24mm — the panel of choice for doors, shelving and sturdy furniture."
+      },
+      {
+        "title": "Decorative Boards",
+        "text": "Laminated, veneer and mahogany-faced boards in 18mm, finished in any of our 24 decorative colours."
+      }
+    ],
+    "values": [
+      {
+        "title": "Quality",
+        "text": "We stand behind the boards we sell — fit for the furniture, joinery and construction they are bought for."
+      },
+      {
+        "title": "Trust",
+        "text": "Prices are published openly and every order detail is confirmed with you before payment."
+      },
+      {
+        "title": "Service",
+        "text": "A team that answers — on WhatsApp, by phone and in person at our Bwaise location."
+      },
+      {
+        "title": "Reliability",
+        "text": "Stock, finish, delivery — arranged properly, so your project keeps moving."
+      }
+    ],
+    "placeholders": [
+      {
+        "label": "Company history",
+        "text": "[Editable placeholder — add the company's founding story here: when it was established, how it grew, and the milestones worth telling customers about.]"
+      },
+      {
+        "label": "Capacity & certifications",
+        "text": "[Editable placeholder — add any production or storage capacity, equipment or certifications the company holds. Nothing is claimed here until the company provides it.]"
+      },
+      {
+        "label": "Our team",
+        "text": "[Editable placeholder — add a short profile of the team and the people customers will meet.]"
+      }
+    ],
+    "mainImage": "/images/about/main.jpg",
+    "secondaryImage": "/images/about/secondary.jpg"
+  },
+  "shipping": {
+    "title": "Shipping & International Supply",
+    "intro": "Dupal Wood Suppliers is based in Bwaise, Kampala, Uganda — and we arrange supply for customers within Uganda and internationally, including the UAE. Shipping is arranged individually for every order, so quantities, packaging and freight are all confirmed with you before payment.",
+    "steps": [
+      {
+        "title": "Enquire on WhatsApp",
+        "text": "Send us your product list, quantities and destination — or use the enquiry button on any product in the catalogue."
+      },
+      {
+        "title": "Share your requirements",
+        "text": "Tell us the destination country or city and any packaging requirements for the shipment."
+      },
+      {
+        "title": "Receive your quotation",
+        "text": "We confirm product availability, packaging requirements and the freight quotation for your order."
+      },
+      {
+        "title": "Shipping confirmed before payment",
+        "text": "Shipping charges and delivery times are confirmed individually before any payment is made."
+      }
+    ],
+    "checklist": [
+      "Products and quantities needed",
+      "Destination country and city",
+      "Packaging requirements",
+      "Any deadline or preferred timeline"
+    ],
+    "note": "We do not publish fixed shipping rates or delivery times — every quotation is confirmed individually by our team before payment.",
+    "image": "/images/shipping/hero.jpg"
+  },
+  "social": {
+    "facebook": "",
+    "instagram": "",
+    "x": ""
+  }
+}

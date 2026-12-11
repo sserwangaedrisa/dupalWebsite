@@ -1,0 +1,182 @@
+backend:
+  name: github
+  repo: YOUR-GITHUB-USERNAME/YOUR-REPO-NAME # ← replace
+  branch: main
+  # base_url: https://YOUR-OAUTH-GATEWAY.example.com # ← only if using Option B
+
+site_url: "https://your-domain.com" # ← replace
+display_url: "https://your-domain.com"
+logo_url: "https://your-domain.com/favicon.svg"
+
+media_folder: "frontend/public/uploads"
+public_folder: "/uploads"
+
+collections:
+  - name: "products"
+    label: "Products"
+    files:
+      - name: "products"
+        label: "Product Catalogue"
+        file: "frontend/src/content/products.json"
+        fields:
+          - name: "products"
+            label: "Products"
+            label_singular: "Product"
+            widget: "list"
+            summary: "{{fields.name}} — {{fields.category}}"
+            fields:
+              - { name: "id", label: "ID (unique)", widget: "string" }
+              - { name: "name", label: "Product name", widget: "string" }
+              - { name: "slug", label: "URL slug", widget: "string" }
+              - name: "category"
+                label: "Category"
+                widget: "select"
+                options:
+                  ["Plywood", "Marine Board", "Block Board", "Decorative Board"]
+              - {
+                  name: "description",
+                  label: "Short description",
+                  widget: "text",
+                }
+              - name: "images"
+                label: "Photographs"
+                widget: "list"
+                field: { name: "image", widget: "image" }
+              - name: "price"
+                label: "Price (UGX per piece)"
+                widget: "number"
+                required: false
+                hint: "Leave empty for 'Request a Quote'"
+              - {
+                  name: "currency",
+                  label: "Currency",
+                  widget: "string",
+                  default: "UGX",
+                }
+              - {
+                  name: "priceUnit",
+                  label: "Price unit",
+                  widget: "string",
+                  default: "per sheet",
+                }
+              - {
+                  name: "thickness",
+                  label: "Thickness",
+                  widget: "string",
+                  required: false,
+                }
+              - name: "dimensions"
+                label: "Dimensions"
+                widget: "list"
+                required: false
+                field: { name: "dimension", widget: "string" }
+              - name: "specifications"
+                label: "Specifications"
+                widget: "object"
+                required: false
+                fields:
+                  - {
+                      name: "Board Type",
+                      label: "Board Type",
+                      widget: "string",
+                    }
+                  - {
+                      name: "Sheet Size",
+                      label: "Sheet Size",
+                      widget: "string",
+                    }
+              - name: "availability"
+                label: "Availability"
+                widget: "select"
+                options: ["In Stock", "On Request", "Made to Order"]
+              - {
+                  name: "featured",
+                  label: "Featured on homepage",
+                  widget: "boolean",
+                  default: false,
+                }
+              - {
+                  name: "order",
+                  label: "Display order",
+                  widget: "number",
+                  default: 100,
+                }
+
+  - name: "site"
+    label: "Site Content"
+    files:
+      - name: "site"
+        label: "Site Configuration"
+        file: "frontend/src/content/site.json"
+        fields:
+          - name: "brand"
+            label: "Brand"
+            widget: "object"
+            fields:
+              - { name: "name", widget: "string" }
+              - { name: "legalName", widget: "string" }
+              - { name: "tagline", widget: "string" }
+          - name: "contact"
+            label: "Contact information"
+            widget: "object"
+            fields:
+              - { name: "phoneDisplay", widget: "string" }
+              - { name: "phoneDigits", widget: "string" }
+              - { name: "whatsappPrimaryDisplay", widget: "string" }
+              - { name: "whatsappPrimaryDigits", widget: "string" }
+              - { name: "whatsappSecondaryDisplay", widget: "string" }
+              - { name: "whatsappSecondaryDigits", widget: "string" }
+              - { name: "whatsappInternationalDisplay", widget: "string" }
+              - { name: "whatsappInternationalDigits", widget: "string" }
+              - { name: "email", widget: "string" }
+              - { name: "addressLine", widget: "string" }
+              - { name: "mapsEmbedQuery", widget: "string" }
+              - { name: "businessHours", widget: "text" }
+          - name: "currencies"
+            label: "Currencies"
+            widget: "list"
+            fields:
+              - { name: "code", widget: "string" }
+              - { name: "label", widget: "string" }
+              - { name: "ugxPerUnit", widget: "number" }
+          - name: "priceList"
+            label: "Price list"
+            widget: "object"
+            fields:
+              - { name: "lastUpdated", widget: "string", hint: "YYYY-MM-DD" }
+              - { name: "title", widget: "string" }
+              - { name: "intro", widget: "text" }
+              - { name: "orderNote", widget: "text" }
+          # The full home/about/shipping schemas from site.json can be added
+          # here using the same pattern — see docs/CMS_USER_GUIDE.md.
+
+  - name: "faq"
+    label: "FAQ"
+    files:
+      - name: "faq"
+        label: "FAQ Items"
+        file: "frontend/src/content/faq.json"
+        fields:
+          - name: "faqs"
+            label: "FAQ items"
+            widget: "list"
+            fields:
+              - { name: "id", widget: "string" }
+              - { name: "question", widget: "string" }
+              - { name: "answer", widget: "text" }
+              - { name: "category", widget: "string" }
+
+  - name: "finishes"
+    label: "Decorative Finishes"
+    files:
+      - name: "finishes"
+        label: "Finish range"
+        file: "frontend/src/content/finishes.json"
+        fields:
+          - name: "finishes"
+            label: "Finishes"
+            widget: "list"
+            fields:
+              - { name: "name", widget: "string" }
+              - { name: "hex", widget: "color" }
+              - { name: "family", widget: "string" }

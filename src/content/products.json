@@ -1,0 +1,394 @@
+{
+  "products": [
+    {
+      "id": "ply-3mm",
+      "name": "3mm Ordinary Plywood",
+      "slug": "3mm-ordinary-plywood",
+      "category": "Plywood",
+      "description": "Thin plywood for light interior work, backing panels and craft or furniture applications.",
+      "images": [
+        "/images/products/board-01.jpg",
+        "/images/products/board-02.jpg",
+        "/images/products/board-03.jpg"
+      ],
+      "price": 11000,
+      "currency": "UGX",
+      "priceUnit": "per sheet",
+      "thickness": "3mm",
+      "dimensions": [
+        "8ft × 4ft (2440mm × 1220mm)"
+      ],
+      "specifications": {
+        "Board Type": "Ordinary (interior) plywood",
+        "Sheet Size": "8ft × 4ft (2440mm × 1220mm)"
+      },
+      "availability": "In Stock",
+      "featured": false,
+      "order": 1
+    },
+    {
+      "id": "ply-6mm",
+      "name": "6mm Ordinary Plywood",
+      "slug": "6mm-ordinary-plywood",
+      "category": "Plywood",
+      "description": "A versatile panel for cabinet backs, partitions and light interior applications.",
+      "images": [
+        "/images/products/board-02.jpg",
+        "/images/products/board-01.jpg",
+        "/images/products/board-04.jpg"
+      ],
+      "price": 25000,
+      "currency": "UGX",
+      "priceUnit": "per sheet",
+      "thickness": "6mm",
+      "dimensions": [
+        "8ft × 4ft (2440mm × 1220mm)"
+      ],
+      "specifications": {
+        "Board Type": "Ordinary (interior) plywood",
+        "Sheet Size": "8ft × 4ft (2440mm × 1220mm)"
+      },
+      "availability": "In Stock",
+      "featured": false,
+      "order": 2
+    },
+    {
+      "id": "ply-9mm",
+      "name": "9mm Ordinary Plywood",
+      "slug": "9mm-ordinary-plywood",
+      "category": "Plywood",
+      "description": "Useful for furniture components, interior lining and general joinery.",
+      "images": [
+        "/images/products/board-01.jpg",
+        "/images/products/board-05.jpg",
+        "/images/products/board-02.jpg"
+      ],
+      "price": 35000,
+      "currency": "UGX",
+      "priceUnit": "per sheet",
+      "thickness": "9mm",
+      "dimensions": [
+        "8ft × 4ft (2440mm × 1220mm)"
+      ],
+      "specifications": {
+        "Board Type": "Ordinary (interior) plywood",
+        "Sheet Size": "8ft × 4ft (2440mm × 1220mm)"
+      },
+      "availability": "In Stock",
+      "featured": false,
+      "order": 3
+    },
+    {
+      "id": "ply-12mm",
+      "name": "12mm Ordinary Plywood",
+      "slug": "12mm-ordinary-plywood",
+      "category": "Plywood",
+      "description": "A stronger panel for shelving, furniture and interior construction.",
+      "images": [
+        "/images/products/board-02.jpg",
+        "/images/products/board-06.jpg",
+        "/images/products/board-01.jpg"
+      ],
+      "price": 50000,
+      "currency": "UGX",
+      "priceUnit": "per sheet",
+      "thickness": "12mm",
+      "dimensions": [
+        "8ft × 4ft (2440mm × 1220mm)"
+      ],
+      "specifications": {
+        "Board Type": "Ordinary (interior) plywood",
+        "Sheet Size": "8ft × 4ft (2440mm × 1220mm)"
+      },
+      "availability": "In Stock",
+      "featured": true,
+      "order": 4
+    },
+    {
+      "id": "ply-15mm",
+      "name": "15mm Ordinary Plywood",
+      "slug": "15mm-ordinary-plywood",
+      "category": "Plywood",
+      "description": "For furniture, shop fittings, partitions and other applications requiring a thicker panel.",
+      "images": [
+        "/images/products/board-05.jpg",
+        "/images/products/board-02.jpg",
+        "/images/products/board-03.jpg"
+      ],
+      "price": 55000,
+      "currency": "UGX",
+      "priceUnit": "per sheet",
+      "thickness": "15mm",
+      "dimensions": [
+        "8ft × 4ft (2440mm × 1220mm)"
+      ],
+      "specifications": {
+        "Board Type": "Ordinary (interior) plywood",
+        "Sheet Size": "8ft × 4ft (2440mm × 1220mm)"
+      },
+      "availability": "In Stock",
+      "featured": false,
+      "order": 5
+    },
+    {
+      "id": "ply-18mm",
+      "name": "18mm Ordinary Plywood",
+      "slug": "18mm-ordinary-plywood",
+      "category": "Plywood",
+      "description": "A thick panel option for furniture, counters, shelving and interior installations.",
+      "images": [
+        "/images/products/board-03.jpg",
+        "/images/products/board-02.jpg",
+        "/images/products/board-04.jpg"
+      ],
+      "price": 60000,
+      "currency": "UGX",
+      "priceUnit": "per sheet",
+      "thickness": "18mm",
+      "dimensions": [
+        "8ft × 4ft (2440mm × 1220mm)"
+      ],
+      "specifications": {
+        "Board Type": "Ordinary (interior) plywood",
+        "Sheet Size": "8ft × 4ft (2440mm × 1220mm)"
+      },
+      "availability": "In Stock",
+      "featured": true,
+      "order": 6
+    },
+    {
+      "id": "mar-12mm",
+      "name": "12mm Marine Board",
+      "slug": "12mm-marine-board",
+      "category": "Marine Board",
+      "description": "Moisture-resistant grade intended for applications exposed to humid conditions.",
+      "images": [
+        "/images/products/board-07.jpg",
+        "/images/products/board-01.jpg",
+        "/images/products/board-03.jpg"
+      ],
+      "price": 50000,
+      "currency": "UGX",
+      "priceUnit": "per sheet",
+      "thickness": "12mm",
+      "dimensions": [
+        "8ft × 4ft (2440mm × 1220mm)"
+      ],
+      "specifications": {
+        "Board Type": "Marine board — moisture-resistant grade",
+        "Sheet Size": "8ft × 4ft (2440mm × 1220mm)"
+      },
+      "availability": "In Stock",
+      "featured": false,
+      "order": 7
+    },
+    {
+      "id": "mar-15mm",
+      "name": "15mm Marine Board",
+      "slug": "15mm-marine-board",
+      "category": "Marine Board",
+      "description": "Marine-grade board for demanding joinery and moisture-exposed applications.",
+      "images": [
+        "/images/products/board-07.jpg",
+        "/images/products/board-03.jpg",
+        "/images/products/board-04.jpg"
+      ],
+      "price": 55000,
+      "currency": "UGX",
+      "priceUnit": "per sheet",
+      "thickness": "15mm",
+      "dimensions": [
+        "8ft × 4ft (2440mm × 1220mm)"
+      ],
+      "specifications": {
+        "Board Type": "Marine board — moisture-resistant grade",
+        "Sheet Size": "8ft × 4ft (2440mm × 1220mm)"
+      },
+      "availability": "In Stock",
+      "featured": false,
+      "order": 8
+    },
+    {
+      "id": "mar-18mm",
+      "name": "18mm Marine Board",
+      "slug": "18mm-marine-board",
+      "category": "Marine Board",
+      "description": "Thicker marine board for furniture and construction requiring a moisture-resistant panel.",
+      "images": [
+        "/images/products/board-03.jpg",
+        "/images/products/board-07.jpg",
+        "/images/products/board-05.jpg"
+      ],
+      "price": 60000,
+      "currency": "UGX",
+      "priceUnit": "per sheet",
+      "thickness": "18mm",
+      "dimensions": [
+        "8ft × 4ft (2440mm × 1220mm)"
+      ],
+      "specifications": {
+        "Board Type": "Marine board — moisture-resistant grade",
+        "Sheet Size": "8ft × 4ft (2440mm × 1220mm)"
+      },
+      "availability": "In Stock",
+      "featured": true,
+      "order": 9
+    },
+    {
+      "id": "blk-18mm",
+      "name": "18mm Ordinary Block Board",
+      "slug": "18mm-ordinary-block-board",
+      "category": "Block Board",
+      "description": "Solid timber core panel ideal for doors, furniture, shelves and interior joinery.",
+      "images": [
+        "/images/products/board-08.jpg",
+        "/images/products/board-07.jpg",
+        "/images/products/board-04.jpg"
+      ],
+      "price": 70000,
+      "currency": "UGX",
+      "priceUnit": "per sheet",
+      "thickness": "18mm",
+      "dimensions": [
+        "8ft × 4ft (2440mm × 1220mm)"
+      ],
+      "specifications": {
+        "Board Type": "Block board — solid timber core",
+        "Sheet Size": "8ft × 4ft (2440mm × 1220mm)"
+      },
+      "availability": "In Stock",
+      "featured": true,
+      "order": 10
+    },
+    {
+      "id": "blk-24mm",
+      "name": "24mm Block Board",
+      "slug": "24mm-block-board",
+      "category": "Block Board",
+      "description": "Thicker blockboard for sturdy furniture, counters and long shelving.",
+      "images": [
+        "/images/products/board-08.jpg",
+        "/images/products/board-05.jpg",
+        "/images/products/board-07.jpg"
+      ],
+      "price": 90000,
+      "currency": "UGX",
+      "priceUnit": "per sheet",
+      "thickness": "24mm",
+      "dimensions": [
+        "8ft × 4ft (2440mm × 1220mm)"
+      ],
+      "specifications": {
+        "Board Type": "Block board — solid timber core",
+        "Sheet Size": "8ft × 4ft (2440mm × 1220mm)"
+      },
+      "availability": "In Stock",
+      "featured": false,
+      "order": 11
+    },
+    {
+      "id": "dec-lam-18mm",
+      "name": "18mm Laminated Board",
+      "slug": "18mm-laminated-board",
+      "category": "Decorative Board",
+      "description": "Decorative laminated finish for furniture, cabinets, counters and shop fittings.",
+      "images": [
+        "/images/products/board-09.jpg",
+        "/images/products/board-10.jpg",
+        "/images/products/board-08.jpg"
+      ],
+      "price": 110000,
+      "currency": "UGX",
+      "priceUnit": "per sheet",
+      "thickness": "18mm",
+      "dimensions": [
+        "8ft × 4ft (2440mm × 1220mm)"
+      ],
+      "specifications": {
+        "Board Type": "Decorative laminated board",
+        "Finish Options": "Choose from our 24-colour decorative finish range"
+      },
+      "availability": "In Stock",
+      "featured": true,
+      "order": 12
+    },
+    {
+      "id": "dec-ven-18mm",
+      "name": "18mm Veneer Board",
+      "slug": "18mm-veneer-board",
+      "category": "Decorative Board",
+      "description": "Veneer-faced board for furniture and interior woodwork.",
+      "images": [
+        "/images/products/board-10.jpg",
+        "/images/products/board-11.jpg",
+        "/images/products/board-09.jpg"
+      ],
+      "price": 80000,
+      "currency": "UGX",
+      "priceUnit": "per sheet",
+      "thickness": "18mm",
+      "dimensions": [
+        "8ft × 4ft (2440mm × 1220mm)"
+      ],
+      "specifications": {
+        "Board Type": "Veneer-faced decorative board",
+        "Finish Options": "Choose from our 24-colour decorative finish range"
+      },
+      "availability": "In Stock",
+      "featured": false,
+      "order": 13
+    },
+    {
+      "id": "dec-mah-18mm",
+      "name": "18mm Mahogany Board",
+      "slug": "18mm-mahogany-board",
+      "category": "Decorative Board",
+      "description": "Mahogany-finish board for furniture and decorative interior applications.",
+      "images": [
+        "/images/products/board-09.jpg",
+        "/images/products/board-11.jpg",
+        "/images/products/board-10.jpg"
+      ],
+      "price": 90000,
+      "currency": "UGX",
+      "priceUnit": "per sheet",
+      "thickness": "18mm",
+      "dimensions": [
+        "8ft × 4ft (2440mm × 1220mm)"
+      ],
+      "specifications": {
+        "Board Type": "Mahogany decorative finish board",
+        "Finish Options": "Choose from our 24-colour decorative finish range"
+      },
+      "availability": "In Stock",
+      "featured": false,
+      "order": 14
+    },
+    {
+      "id": "ply-24mm",
+      "name": "24mm Ordinary Plywood",
+      "slug": "24mm-ordinary-plywood",
+      "category": "Plywood",
+      "description": "Price to be confirmed by Dupal Wood Suppliers before ordering.",
+      "images": [
+        "/images/products/board-03.jpg",
+        "/images/products/board-05.jpg",
+        "/images/products/board-12.jpg"
+      ],
+      "price": null,
+      "currency": "UGX",
+      "priceUnit": "per sheet",
+      "thickness": "24mm",
+      "dimensions": [
+        "8ft × 4ft (2440mm × 1220mm)"
+      ],
+      "specifications": {
+        "Board Type": "Ordinary (interior) plywood",
+        "Sheet Size": "8ft × 4ft (2440mm × 1220mm)"
+      },
+      "availability": "On Request",
+      "featured": false,
+      "order": 15
+    }
+  ]
+}

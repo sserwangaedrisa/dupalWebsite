@@ -1,0 +1,28 @@
+{
+  "finishes": [
+    { "name": "Brown Cherry", "hex": "#6e352c", "family": "Cherries & Reds" },
+    { "name": "Dark Cherry", "hex": "#4a1c17", "family": "Cherries & Reds" },
+    { "name": "Cherry", "hex": "#8c3b2b", "family": "Cherries & Reds" },
+    { "name": "Oxford Cherry", "hex": "#5c261e", "family": "Cherries & Reds" },
+    { "name": "Mahogany", "hex": "#6b241c", "family": "Cherries & Reds" },
+    { "name": "Red", "hex": "#b91c1c", "family": "Cherries & Reds" },
+    { "name": "Natural Oak", "hex": "#c89d66", "family": "Oaks & Lights" },
+    { "name": "Red Oak", "hex": "#b06c44", "family": "Oaks & Lights" },
+    { "name": "Laurel Oak", "hex": "#9e7b56", "family": "Oaks & Lights" },
+    { "name": "White Oak", "hex": "#d8c3a5", "family": "Oaks & Lights" },
+    { "name": "Cream", "hex": "#f5f0dc", "family": "Oaks & Lights" },
+    { "name": "Maple", "hex": "#e0be8b", "family": "Oaks & Lights" },
+    { "name": "Bavarian Beech", "hex": "#cfa172", "family": "Oaks & Lights" },
+    { "name": "Sapele", "hex": "#7c3f2c", "family": "Dark & Rich" },
+    { "name": "Elmo", "hex": "#8a5a3c", "family": "Dark & Rich" },
+    { "name": "Dark Walnut", "hex": "#3e2723", "family": "Dark & Rich" },
+    { "name": "American Walnut", "hex": "#5d4037", "family": "Dark & Rich" },
+    { "name": "Teak", "hex": "#9c6631", "family": "Dark & Rich" },
+    { "name": "Yellow", "hex": "#eab308", "family": "Solid Colours" },
+    { "name": "Orange", "hex": "#ea580c", "family": "Solid Colours" },
+    { "name": "Light Grey", "hex": "#cbd5e1", "family": "Solid Colours" },
+    { "name": "Dark Grey", "hex": "#475569", "family": "Solid Colours" },
+    { "name": "White", "hex": "#ffffff", "family": "Solid Colours" },
+    { "name": "Blue", "hex": "#1d4ed8", "family": "Solid Colours" }
+  ]
+}

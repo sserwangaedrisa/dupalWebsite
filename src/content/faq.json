@@ -1,0 +1,52 @@
+{
+  "faqs": [
+    {
+      "id": "q1",
+      "question": "What types of boards do you supply?",
+      "answer": "We supply ordinary plywood (3mm to 24mm), marine boards (12mm, 15mm and 18mm), block boards (18mm and 24mm) and decorative boards — laminated, veneer and mahogany finishes in 18mm. Alongside our boards, our supply lines include doors, windows, timber, MDF and furniture. Confirm current stock with our team before ordering.",
+      "category": "Products"
+    },
+    {
+      "id": "q2",
+      "question": "What are the available board dimensions?",
+      "answer": "Our boards come in the standard sheet size of 8ft × 4ft (2440mm × 1220mm), with thicknesses from 3mm to 24mm depending on the product line. For custom sizes or cut-to-size requirements, message our team on WhatsApp.",
+      "category": "Products"
+    },
+    {
+      "id": "q8",
+      "question": "What decorative finishes are available?",
+      "answer": "Our decorative finish colour range includes 24 finishes — cherries, oaks, walnuts, teak, maple, sapele and solid colours. Browse the colour range on our website, select a finish and attach it to your WhatsApp enquiry. The actual finish and stock should be confirmed before ordering.",
+      "category": "Products"
+    },
+    {
+      "id": "q3",
+      "question": "Can I order in bulk?",
+      "answer": "Yes. We serve both wholesale and retail customers. For bulk orders, request a quotation through WhatsApp with your product list, quantities and delivery location, and our team will confirm pricing and availability with you.",
+      "category": "Orders & Pricing"
+    },
+    {
+      "id": "q5",
+      "question": "How can I obtain the latest price list?",
+      "answer": "The official price list is published on our Price List page, where you can also print it or save it as a PDF. You can also request the latest price list any time on WhatsApp.",
+      "category": "Orders & Pricing"
+    },
+    {
+      "id": "q4",
+      "question": "Do you supply international customers?",
+      "answer": "Yes. Alongside local delivery in Kampala and across Uganda, international shipping — including to the UAE — can be arranged after confirming product quantities, destination, packaging requirements and freight quotation.",
+      "category": "International"
+    },
+    {
+      "id": "q6",
+      "question": "How do I request a shipping quotation?",
+      "answer": "Send us a WhatsApp message with the products and quantities you need, your destination country or city, and any packaging requirements. Shipping charges and delivery times are confirmed individually before payment.",
+      "category": "International"
+    },
+    {
+      "id": "q7",
+      "question": "How can I contact the company?",
+      "answer": "Call +256 752 091 870, message us on WhatsApp at +256 705 745 137 or +256 746 214 848 (international customers can reach us on +971 55 529 6756), email Dupalwood9@gmail.com, or visit us in Bwaise, Kampala, Uganda.",
+      "category": "Contact"
+    }
+  ]
+}
