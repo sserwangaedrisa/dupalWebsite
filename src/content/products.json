@@ -7,6 +7,10 @@
       "category": "Plywood",
       "description": "Thin plywood for light interior work, backing panels and craft or furniture applications.",
       "images": [
+        "/images/products/3mm ply wood.jpeg",
+        "/images/products/Ply wood 3mm oridinary.jpeg",
+        "/images/products/Ply wood 3mm oridinary (2).jpeg",
+        "/images/products/Ply wood 3mm oridinary (3).jpeg",
         "/images/products/board-01.jpg",
         "/images/products/board-02.jpg",
         "/images/products/board-03.jpg"
@@ -85,6 +89,9 @@
       "category": "Plywood",
       "description": "A stronger panel for shelving, furniture and interior construction.",
       "images": [
+        "/images/products/Ply wood ordinary 12mm.jpeg",
+        "/images/products/Ply wood ordinary 12mm (2).jpeg",
+        "/images/products/Ply wood ordinary 12mm (3).jpeg",
         "/images/products/board-02.jpg",
         "/images/products/board-06.jpg",
         "/images/products/board-01.jpg"
@@ -111,9 +118,8 @@
       "category": "Plywood",
       "description": "For furniture, shop fittings, partitions and other applications requiring a thicker panel.",
       "images": [
-        "/images/products/board-05.jpg",
-        "/images/products/board-02.jpg",
-        "/images/products/board-03.jpg"
+        "/images/products/15mm Ordinary Plywood.jpg",
+        "/images/products/15mm Ordinary Plywood2.jpg"
       ],
       "price": 55000,
       "currency": "UGX",
@@ -135,13 +141,16 @@
       "name": "18mm Ordinary Plywood",
       "slug": "18mm-ordinary-plywood",
       "category": "Plywood",
-      "description": "A thick panel option for furniture, counters, shelving and interior installations.",
+      "description": "Price to be confirmed by Dupal Wood Suppliers before ordering.",
       "images": [
+        "/images/products/Multiple ply 18mm.jpeg",
+        "/images/products/Multiple ply 18mm (2).jpeg",
+        "/images/products/Multiple ply 18mm (3).jpeg",
         "/images/products/board-03.jpg",
         "/images/products/board-02.jpg",
         "/images/products/board-04.jpg"
       ],
-      "price": 60000,
+      "price": null,
       "currency": "UGX",
       "priceUnit": "per sheet",
       "thickness": "18mm",
@@ -152,7 +161,7 @@
         "Board Type": "Ordinary (interior) plywood",
         "Sheet Size": "8ft × 4ft (2440mm × 1220mm)"
       },
-      "availability": "In Stock",
+      "availability": "On Request",
       "featured": true,
       "order": 6
     },
@@ -163,9 +172,11 @@
       "category": "Marine Board",
       "description": "Moisture-resistant grade intended for applications exposed to humid conditions.",
       "images": [
-        "/images/products/board-07.jpg",
-        "/images/products/board-01.jpg",
-        "/images/products/board-03.jpg"
+        "/images/products/board-12.jpg",
+        "/images/products/12mm Marine Board.avif",
+        "/images/products/12mm Marine Board1.png",
+        "/images/products/12mm Marine Board2.png",
+        "/images/products/12mm Marine Board3.jpg"
       ],
       "price": 50000,
       "currency": "UGX",
@@ -189,9 +200,10 @@
       "category": "Marine Board",
       "description": "Marine-grade board for demanding joinery and moisture-exposed applications.",
       "images": [
-        "/images/products/board-07.jpg",
-        "/images/products/board-03.jpg",
-        "/images/products/board-04.jpg"
+        "/images/products/15mm Marine Board.jpg",
+        "/images/products/15mm Marine Board1.webp",
+        "/images/products/15mm Marine Board3.webp",
+        "/images/products/15mm Marine Board4.avif"
       ],
       "price": 55000,
       "currency": "UGX",
@@ -215,11 +227,12 @@
       "category": "Marine Board",
       "description": "Thicker marine board for furniture and construction requiring a moisture-resistant panel.",
       "images": [
+        "/images/products/Marine 18mm.jpeg",
         "/images/products/board-03.jpg",
         "/images/products/board-07.jpg",
         "/images/products/board-05.jpg"
       ],
-      "price": 60000,
+      "price": 70000,
       "currency": "UGX",
       "priceUnit": "per sheet",
       "thickness": "18mm",
@@ -241,11 +254,15 @@
       "category": "Block Board",
       "description": "Solid timber core panel ideal for doors, furniture, shelves and interior joinery.",
       "images": [
+        "/images/products/Block board 0rdinary 18mm.jpeg",
+        "/images/products/Block board 18mm ordinary.jpeg",
+        "/images/products/Block board 18mm chelly.jpeg",
+        "/images/products/Block board 18 mm.jpeg",
         "/images/products/board-08.jpg",
         "/images/products/board-07.jpg",
         "/images/products/board-04.jpg"
       ],
-      "price": 70000,
+      "price": 60000,
       "currency": "UGX",
       "priceUnit": "per sheet",
       "thickness": "18mm",
@@ -271,7 +288,7 @@
         "/images/products/board-05.jpg",
         "/images/products/board-07.jpg"
       ],
-      "price": 90000,
+      "price": 95000,
       "currency": "UGX",
       "priceUnit": "per sheet",
       "thickness": "24mm",
@@ -293,6 +310,9 @@
       "category": "Decorative Board",
       "description": "Decorative laminated finish for furniture, cabinets, counters and shop fittings.",
       "images": [
+        "/images/products/Block baord Laminated white 18mm.jpeg",
+        "/images/products/Red ork Laminated block board 18mm.jpeg",
+        "/images/products/Red ork Laminated block board 18mm (2).jpeg",
         "/images/products/board-09.jpg",
         "/images/products/board-10.jpg",
         "/images/products/board-08.jpg"
@@ -319,6 +339,7 @@
       "category": "Decorative Board",
       "description": "Veneer-faced board for furniture and interior woodwork.",
       "images": [
+        "/images/products/18mm-veneer-plywood-board.webp",
         "/images/products/board-10.jpg",
         "/images/products/board-11.jpg",
         "/images/products/board-09.jpg"
@@ -345,6 +366,7 @@
       "category": "Decorative Board",
       "description": "Mahogany-finish board for furniture and decorative interior applications.",
       "images": [
+        "/images/products/mahogany boards.avif",
         "/images/products/board-09.jpg",
         "/images/products/board-11.jpg",
         "/images/products/board-10.jpg"
@@ -389,6 +411,178 @@
       "availability": "On Request",
       "featured": false,
       "order": 15
+    },
+    {
+      "id": "ceiling-9mm",
+      "name": "9mm Ceiling Board",
+      "slug": "9mm-ceiling-board",
+      "category": "Ceiling Board",
+      "description": "Plain 9mm ceiling board for interior ceiling finishes.",
+      "images": [
+        "/images/products/ceiling board 9mm.jpeg"
+      ],
+      "price": 25000,
+      "currency": "UGX",
+      "priceUnit": "per sheet",
+      "thickness": "9mm",
+      "dimensions": [
+        "8ft × 4ft (2440mm × 1220mm)"
+      ],
+      "specifications": {
+        "Board Type": "Plain ceiling board",
+        "Sheet Size": "8ft × 4ft (2440mm × 1220mm)"
+      },
+      "availability": "In Stock",
+      "featured": false,
+      "order": 16
+    },
+    {
+      "id": "ceiling-flower-9mm",
+      "name": "9mm Flower Ceiling Board",
+      "slug": "9mm-flower-ceiling-board",
+      "category": "Ceiling Board",
+      "description": "Decorative flower-pattern 9mm ceiling board.",
+      "images": [
+        "/images/products/Ceiling board floor 9mm.jpeg"
+      ],
+      "price": 25000,
+      "currency": "UGX",
+      "priceUnit": "per sheet",
+      "thickness": "9mm",
+      "dimensions": [
+        "8ft × 4ft (2440mm × 1220mm)"
+      ],
+      "specifications": {
+        "Board Type": "Flower-pattern ceiling board",
+        "Sheet Size": "8ft × 4ft (2440mm × 1220mm)"
+      },
+      "availability": "In Stock",
+      "featured": false,
+      "order": 17
+    },
+    {
+      "id": "mdf-orange-18mm",
+      "name": "18mm Orange MDF Board",
+      "slug": "18mm-orange-mdf-board",
+      "category": "MDF",
+      "description": "Orange-finish 18mm MDF board for furniture and interior applications.",
+      "images": [
+        "/images/products/MDF orange.jpeg",
+        "/images/products/MDF.jpeg"
+      ],
+      "price": 95000,
+      "currency": "UGX",
+      "priceUnit": "per sheet",
+      "thickness": "18mm",
+      "dimensions": [
+        "8ft × 4ft (2440mm × 1220mm)"
+      ],
+      "specifications": {
+        "Board Type": "MDF board — orange finish",
+        "Sheet Size": "8ft × 4ft (2440mm × 1220mm)"
+      },
+      "availability": "In Stock",
+      "featured": false,
+      "order": 18
+    },
+    {
+      "id": "multiple-ply-18mm",
+      "name": "18mm Multiple Ply",
+      "slug": "18mm-multiple-ply",
+      "category": "Plywood",
+      "description": "Price to be confirmed by Dupal Wood Suppliers before ordering.",
+      "images": [
+        "/images/products/Multiple ply 18mm.jpeg",
+        "/images/products/Multiple ply 18mm (2).jpeg",
+        "/images/products/Multiple ply 18mm (3).jpeg"
+      ],
+      "price": null,
+      "currency": "UGX",
+      "priceUnit": "per sheet",
+      "thickness": "18mm",
+      "dimensions": [
+        "8ft × 4ft (2440mm × 1220mm)"
+      ],
+      "specifications": {
+        "Board Type": "Multiple ply",
+        "Sheet Size": "8ft × 4ft (2440mm × 1220mm)"
+      },
+      "availability": "On Request",
+      "featured": false,
+      "order": 19
+    },
+    {
+      "id": "particle-red-18mm",
+      "name": "18mm Red Particle Board",
+      "slug": "18mm-red-particle-board",
+      "category": "Particle Board",
+      "description": "Red-finish 18mm particle board for furniture and interior use.",
+      "images": [
+        "/images/products/Particle boards 18mm red.avif"
+      ],
+      "price": 90000,
+      "currency": "UGX",
+      "priceUnit": "per sheet",
+      "thickness": "18mm",
+      "dimensions": [
+        "8ft × 4ft (2440mm × 1220mm)"
+      ],
+      "specifications": {
+        "Board Type": "Particle board — red finish",
+        "Sheet Size": "8ft × 4ft (2440mm × 1220mm)"
+      },
+      "availability": "In Stock",
+      "featured": false,
+      "order": 20
+    },
+    {
+      "id": "particle-white-18mm",
+      "name": "18mm White Particle Board",
+      "slug": "18mm-white-particle-board",
+      "category": "Particle Board",
+      "description": "White-finish 18mm particle board for furniture and interior use.",
+      "images": [
+        "/images/products/Particle boards 18mm White.avif"
+      ],
+      "price": 90000,
+      "currency": "UGX",
+      "priceUnit": "per sheet",
+      "thickness": "18mm",
+      "dimensions": [
+        "8ft × 4ft (2440mm × 1220mm)"
+      ],
+      "specifications": {
+        "Board Type": "Particle board — white finish",
+        "Sheet Size": "8ft × 4ft (2440mm × 1220mm)"
+      },
+      "availability": "In Stock",
+      "featured": false,
+      "order": 21
+    },
+    {
+      "id": "blk-lam-red-oak-18mm",
+      "name": "18mm Red Oak Laminated Block Board",
+      "slug": "18mm-red-oak-laminated-block-board",
+      "category": "Block Board",
+      "description": "Red oak laminated 18mm block board for furniture and interior joinery.",
+      "images": [
+        "/images/products/Red ork Laminated block board 18mm.jpeg",
+        "/images/products/Red ork Laminated block board 18mm (2).jpeg"
+      ],
+      "price": 110000,
+      "currency": "UGX",
+      "priceUnit": "per sheet",
+      "thickness": "18mm",
+      "dimensions": [
+        "8ft × 4ft (2440mm × 1220mm)"
+      ],
+      "specifications": {
+        "Board Type": "Red oak laminated block board",
+        "Sheet Size": "8ft × 4ft (2440mm × 1220mm)"
+      },
+      "availability": "In Stock",
+      "featured": false,
+      "order": 22
     }
   ]
 }

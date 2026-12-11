@@ -74,7 +74,7 @@ export function Navbar() {
   const { contact } = SITE;
 
   return (
-    <div className="no-print sticky top-0 z-50">
+    <div className="no-print">
       {/* Announcement bar */}
       <div className="bg-forest-deep text-[#B2C7BC]">
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-1.5 text-[12.5px] sm:px-6">
@@ -146,14 +146,17 @@ export function Navbar() {
               <NavLink
                 key={item.to}
                 to={item.to}
+                end={item.to === "/"}
                 data-testid={navTestId(item.to)}
                 className={({ isActive }) =>
                   cn(
                     "gold-underline py-1 text-sm font-bold",
-                    isActive ? "text-gold-soft" : "text-white",
+                    isActive
+                      ? "text-gold-soft underline decoration-gold-soft decoration-2 underline-offset-4"
+                      : "text-white",
                   )
                 }
-                data-active={item.to === location.pathname}
+                data-active={item.to === location.pathname || undefined}
               >
                 {item.label}
               </NavLink>
@@ -207,6 +210,7 @@ export function Navbar() {
                     <NavLink
                       key={item.to}
                       to={item.to}
+                      end={item.to === "/"}
                       data-testid={`mobile-${navTestId(item.to)}`}
                       className={({ isActive }) =>
                         cn(

@@ -32,7 +32,15 @@ collections:
                 label: "Category"
                 widget: "select"
                 options:
-                  ["Plywood", "Marine Board", "Block Board", "Decorative Board"]
+                  [
+                    "Plywood",
+                    "Marine Board",
+                    "Block Board",
+                    "Decorative Board",
+                    "Ceiling Board",
+                    "MDF",
+                    "Particle Board",
+                  ]
               - {
                   name: "description",
                   label: "Short description",
