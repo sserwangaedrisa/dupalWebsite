@@ -31,7 +31,10 @@ export function ProductModal({
 }: ProductModalProps) {
   const { currency, format } = useCurrency();
   const [index, setIndex] = useState(0);
-  const [failedImages, setFailedImages] = useState<Set<string>>(() => new Set());
+  const [imageOpen, setImageOpen] = useState(false);
+  const [failedImages, setFailedImages] = useState<Set<string>>(
+    () => new Set(),
+  );
 
   const images = product?.images ?? [];
   const count = images.length;
@@ -58,7 +61,13 @@ export function ProductModal({
   const specEntries = Object.entries(product.specifications ?? {});
 
   return (
-    <Dialog open={open} onOpenChange={(next) => onOpenChange(next)}>
+    <Dialog
+      open={open}
+      onOpenChange={(next) => {
+        if (!next) setImageOpen(false);
+        onOpenChange(next);
+      }}
+    >
       <DialogContent
         data-testid={`product-modal-${product.id}`}
         className="max-h-[90vh] overflow-y-auto p-0 sm:max-w-4xl"
@@ -68,17 +77,24 @@ export function ProductModal({
           <div className="flex flex-col bg-cream p-4 md:p-5">
             <div className="relative aspect-[4/3] overflow-hidden rounded-lg bg-white shadow-sm">
               {activeImage && !failedImages.has(activeImage) ? (
-                <img
-                  key={activeImage}
-                  src={activeImage}
-                  alt={`${product.name} — photograph ${index + 1} of ${count}`}
-                  onError={() =>
-                    setFailedImages((current) =>
-                      new Set(current).add(activeImage),
-                    )
-                  }
-                  className="size-full bg-white object-contain p-2"
-                />
+                <button
+                  type="button"
+                  onClick={() => setImageOpen(true)}
+                  aria-label={`View photograph ${index + 1} of ${product.name} full screen`}
+                  className="block size-full cursor-zoom-in border-0 bg-transparent p-0"
+                >
+                  <img
+                    key={activeImage}
+                    src={activeImage}
+                    alt={`${product.name} — photograph ${index + 1} of ${count}`}
+                    onError={() =>
+                      setFailedImages((current) =>
+                        new Set(current).add(activeImage),
+                      )
+                    }
+                    className="size-full bg-white object-contain p-2"
+                  />
+                </button>
               ) : (
                 <div className="flex size-full flex-col items-center justify-center gap-2 text-ink-soft">
                   <TreePine className="size-10" />
@@ -252,6 +268,26 @@ export function ProductModal({
           </div>
         </div>
       </DialogContent>
+      <Dialog open={imageOpen} onOpenChange={setImageOpen}>
+        <DialogContent
+          showCloseButton
+          onClick={(event) => {
+            if (event.target === event.currentTarget) setImageOpen(false);
+          }}
+          className="!top-0 !left-0 !translate-x-0 !translate-y-0 z-[60] flex h-dvh w-screen max-h-none max-w-none items-center justify-center rounded-none border-0 bg-black/95 p-4 sm:max-w-none"
+        >
+          <DialogTitle className="sr-only">
+            Full-screen photograph of {product.name}
+          </DialogTitle>
+          {activeImage && !failedImages.has(activeImage) ? (
+            <img
+              src={activeImage}
+              alt={`${product.name} — photograph ${index + 1} of ${count}`}
+              className="max-h-[calc(100dvh-2rem)] max-w-[calc(100vw-2rem)] object-contain"
+            />
+          ) : null}
+        </DialogContent>
+      </Dialog>
     </Dialog>
   );
 }

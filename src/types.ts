@@ -40,11 +40,6 @@ export interface CurrencyDef {
   ugxPerUnit: number;
 }
 
-export interface StatItem {
-  value: string;
-  label: string;
-}
-
 export interface WhyChooseUsItem {
   icon: string;
   title: string;
@@ -89,8 +84,6 @@ export interface SiteConfig {
     heroCategories: string;
     heroDescription: string;
     heroImage: string;
-    showroomImage: string;
-    stats: StatItem[];
     whyChooseUs: WhyChooseUsItem[];
     international: {
       title: string;

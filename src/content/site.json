@@ -46,22 +46,7 @@
     "heroTitle": "Quality Wood Products You Can Trust",
     "heroCategories": "Doors • Windows • Plywood • Timber • MDF • Furniture",
     "heroDescription": "Dupal Wood Suppliers Industries Co. Ltd. supplies plywood, marine boards, block boards and decorative boards from Bwaise, Kampala — to customers across Uganda and around the world. Wholesale and retail, with delivery solutions for your orders.",
-    "heroImage": "/images/home/hero.jpg",
-    "showroomImage": "/images/home/showroom.jpg",
-    "stats": [
-      {
-        "value": "15+",
-        "label": "Board product lines"
-      },
-      {
-        "value": "4",
-        "label": "Core board categories"
-      },
-      {
-        "value": "Local & Intl",
-        "label": "Supply and delivery arrangements"
-      }
-    ],
+    "heroImage": "/images/products/cover home.jpg",
     "whyChooseUs": [
       {
         "icon": "badge-check",

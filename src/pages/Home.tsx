@@ -53,7 +53,7 @@ export default function Home() {
         <img
           src={home.heroImage}
           alt="Stacks of timber and plywood boards in a large warehouse"
-          className="absolute inset-0 size-full object-cover"
+          className="absolute inset-0 size-full object-contain"
           fetchPriority="high"
         />
         <div className="hero-scrim absolute inset-0" aria-hidden="true" />
@@ -102,51 +102,6 @@ export default function Home() {
                 </WhatsAppButton>
               </div>
             </Reveal>
-          </div>
-        </div>
-      </section>
-
-      {/* --------------------- Showroom card + stats strip -------------------- */}
-      <section className="bg-paper">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6">
-          <Reveal className="-mt-16 lg:-mt-24">
-            <div className="overflow-hidden rounded-3xl border-2 border-white/20 bg-[#2b1b12] shadow-[0_14px_30px_rgba(0,0,0,0.3)]">
-              <img
-                src={home.showroomImage}
-                alt="Boards and planks stacked in the Dupal Wood Suppliers warehouse"
-                loading="lazy"
-                className="aspect-[21/9] w-full object-cover"
-              />
-              <div className="rack-strip px-6 py-3">
-                <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-gold/40 bg-forest/85 px-5 py-4 backdrop-blur-sm">
-                  <p className="text-sm font-medium text-[#f3efe6]">
-                    <strong className="block font-heading text-base font-semibold text-gold">
-                      Wholesale &amp; retail
-                    </strong>
-                    Prices are per piece. Confirm stock, finishes and delivery
-                    with our team.
-                  </p>
-                  <span className="rounded border-l-4 border-forest bg-white px-3 py-1.5 font-mono text-xs font-bold text-ink shadow">
-                    UGX prices listed · USD &amp; AED approx.
-                  </span>
-                </div>
-              </div>
-            </div>
-          </Reveal>
-
-          <div className="grid grid-cols-2 gap-4 py-12 md:grid-cols-3">
-            {home.stats.map((stat, i) => (
-              <Reveal key={stat.label} delay={i * 0.06}>
-                <div className="rounded-xl border border-line bg-card p-5 text-center shadow-sm">
-                  <p className="font-heading text-2xl font-semibold text-forest md:text-3xl">
-                    {stat.value}
-                  </p>
-                  <p className="mt-1 text-xs font-medium text-ink-soft">
-                    {stat.label}
-                  </p>
-                </div>
-              </Reveal>
-            ))}
           </div>
         </div>
       </section>

@@ -82,7 +82,10 @@
       "slug": "12mm-ordinary-plywood",
       "category": "Plywood",
       "description": "A stronger panel for shelving, furniture and interior construction.",
-      "images": [],
+      "images": [
+        "/images/products/12mm Ordinary Plywood.webp",
+        "/images/products/12mm Ordinary Plywood2.webp"
+      ],
       "price": 50000,
       "currency": "UGX",
       "priceUnit": "per sheet",
@@ -308,7 +311,10 @@
       "slug": "18mm-veneer-board",
       "category": "Decorative Board",
       "description": "Veneer-faced board for furniture and interior woodwork.",
-      "images": [],
+      "images": [
+        "/images/products/18mm Veneer Board1.webp",
+        "/images/products/18mm Veneer Board2.webp"
+      ],
       "price": 80000,
       "currency": "UGX",
       "priceUnit": "per sheet",
@@ -429,13 +435,25 @@
     },
     {
       "id": "mdf-orange-18mm",
-      "name": "18mm Orange MDF Board",
+      "name": "MDF boards",
       "slug": "18mm-orange-mdf-board",
       "category": "MDF",
       "description": "Orange-finish 18mm MDF board for furniture and interior applications.",
       "images": [
         "/images/products/MDF orange.jpeg",
-        "/images/products/18mm Orange MDF Board11.webp"
+        "/images/products/18mm Orange MDF Board 10 - Copy.jpg",
+        "/images/products/18mm Orange MDF Board 2.avif",
+        "/images/products/18mm Orange MDF Board 5.avif",
+        "/images/products/18mm Orange MDF Board 6.webp",
+        "/images/products/18mm Orange MDF Board 9.webp",
+        "/images/products/18mm Orange MDF Board p.webp",
+        "/images/products/18mm Orange MDF Board11 - Copy.webp",
+        "/images/products/18mm Orange MDF Board11.webp",
+        "/images/products/18mm Orange MDF Board12 - Copy.webp",
+        "/images/products/18mm Orange MDF Board13 - Copy.webp",
+        "/images/products/18mm Orange MDF Board3.webp",
+        "/images/products/18mm Orange MDF Board7.webp",
+        "/images/products/18mm Orange MDF Board8.webp"
       ],
       "price": 95000,
       "currency": "UGX",
