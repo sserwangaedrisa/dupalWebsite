@@ -26,12 +26,6 @@ export interface Product {
   order: number;
 }
 
-export interface Finish {
-  name: string;
-  hex: string;
-  family: string;
-}
-
 export interface FaqItem {
   id: string;
   question: string;

@@ -3,7 +3,6 @@ import { ArrowUpDown, PackageSearch, Search } from "lucide-react";
 import type { Product } from "../types";
 import { getCategories, PRODUCTS, SITE, sortProducts } from "../lib/site";
 import { PageMeta } from "../components/shared/PageMeta";
-import { FinishSwatches } from "../components/products/FinishSwatches";
 import { ProductCard } from "../components/products/ProductCard";
 import { ProductModal } from "../components/products/ProductModal";
 import { Button } from "../components/ui/button";
@@ -228,25 +227,11 @@ export default function Products() {
             </div>
           )}
 
-          {/* Decorative finish range (preserved interaction) */}
-          <div className="mt-16 rounded-2xl border border-line bg-card p-6 shadow-sm sm:p-8">
-            <h2 className="font-heading text-2xl font-semibold tracking-tight text-forest">
-              Decorative Finish Colour Range
-            </h2>
-            <p className="mt-2 max-w-2xl text-sm leading-relaxed text-ink-soft">
-              Tap any colour swatch to select it — the finish is added to your
-              WhatsApp enquiries. Sample names transcribed from our colour
-              chart; actual finish and stock should be confirmed before
-              ordering.
-            </p>
-            <div className="mt-6">
-              <FinishSwatches />
-            </div>
-          </div>
         </div>
       </section>
 
       <ProductModal
+        key={activeProduct?.id ?? "no-product"}
         product={activeProduct}
         open={modalOpen}
         onOpenChange={setModalOpen}

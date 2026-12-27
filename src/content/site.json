@@ -54,10 +54,6 @@
         "label": "Board product lines"
       },
       {
-        "value": "24",
-        "label": "Decorative finish colours"
-      },
-      {
         "value": "4",
         "label": "Core board categories"
       },
@@ -112,8 +108,8 @@
           "text": "Our official price list is published and kept up to date — no surprises when you order."
         },
         {
-          "title": "Finish chosen by you",
-          "text": "Pick from our 24-colour decorative finish range and attach your choice to the order."
+          "title": "Decorative board options",
+          "text": "Ask our team about current laminated, veneer and mahogany board availability."
         }
       ],
       "image": "/images/home/quality.jpg"
@@ -144,7 +140,7 @@
       },
       {
         "title": "Decorative Boards",
-        "text": "Laminated, veneer and mahogany-faced boards in 18mm, finished in any of our 24 decorative colours."
+        "text": "Laminated, veneer and mahogany-faced boards in 18mm. Contact our team to confirm current options and stock."
       }
     ],
     "values": [

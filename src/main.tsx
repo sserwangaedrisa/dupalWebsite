@@ -4,16 +4,13 @@ import { BrowserRouter } from "react-router-dom";
 import "./index.css";
 import App from "./App.tsx";
 import { CurrencyProvider } from "./lib/currency";
-import { FinishProvider } from "./lib/finish";
 
 createRoot(document.getElementById("root")!).render(
   <StrictMode>
     <CurrencyProvider>
-      <FinishProvider>
-        <BrowserRouter>
-          <App />
-        </BrowserRouter>
-      </FinishProvider>
+      <BrowserRouter>
+        <App />
+      </BrowserRouter>
     </CurrencyProvider>
   </StrictMode>,
 );

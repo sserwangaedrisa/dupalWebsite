@@ -17,7 +17,6 @@ import { PageMeta } from "../components/shared/PageMeta";
 import { Reveal } from "../components/shared/Reveal";
 import { SectionHeading } from "../components/shared/SectionHeading";
 import { WhatsAppButton } from "../components/shared/WhatsAppButton";
-import { FinishSwatches } from "../components/products/FinishSwatches";
 import { ProductCard } from "../components/products/ProductCard";
 import { ProductModal } from "../components/products/ProductModal";
 import { buttonVariants } from "../components/ui/button";
@@ -135,7 +134,7 @@ export default function Home() {
             </div>
           </Reveal>
 
-          <div className="grid grid-cols-2 gap-4 py-12 md:grid-cols-4">
+          <div className="grid grid-cols-2 gap-4 py-12 md:grid-cols-3">
             {home.stats.map((stat, i) => (
               <Reveal key={stat.label} delay={i * 0.06}>
                 <div className="rounded-xl border border-line bg-card p-5 text-center shadow-sm">
@@ -175,7 +174,7 @@ export default function Home() {
                       }
                       alt={`${cat.name} boards supplied by Dupal Wood Suppliers`}
                       loading="lazy"
-                      className="size-full object-cover transition-transform duration-500 group-hover:scale-105"
+                      className="size-full bg-white object-contain p-2 transition-transform duration-500 group-hover:scale-[1.02]"
                     />
                   </div>
                   <div className="flex items-center justify-between gap-2 p-4">
@@ -323,8 +322,9 @@ export default function Home() {
             <p className="mt-4 max-w-2xl text-base leading-relaxed text-ink-soft">
               Our range covers the boards builders reach for every day: ordinary
               plywood from 3mm to 24mm, moisture-resistant marine boards,
-              solid-core block boards and decorative boards in 24 finishes —
-              plus doors, windows, timber, MDF and furniture supply lines.
+              solid-core block boards and laminated, veneer and mahogany-faced
+              decorative boards — plus doors, windows, timber, MDF and furniture
+              supply lines.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <Link
@@ -395,20 +395,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* --------------------------- Finish range ----------------------------- */}
-      <section className="bg-paper">
-        <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6">
-          <SectionHeading
-            overline="Decorative finish colour range"
-            title="Pick a finish — we'll attach it to your order"
-            text="Tap any swatch to select a decorative finish. Your chosen finish is remembered and added to product enquiries as you browse."
-          />
-          <div className="mt-8">
-            <FinishSwatches />
-          </div>
-        </div>
-      </section>
-
       {/* ------------------------------- CTA ---------------------------------- */}
       <section className="bg-gold">
         <div className="mx-auto flex max-w-7xl flex-col items-start justify-between gap-6 px-4 py-14 sm:px-6 md:flex-row md:items-center">
@@ -442,6 +428,7 @@ export default function Home() {
       </section>
 
       <ProductModal
+        key={activeProduct?.id ?? "no-product"}
         product={activeProduct}
         open={modalOpen}
         onOpenChange={setModalOpen}

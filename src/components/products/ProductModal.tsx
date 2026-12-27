@@ -1,9 +1,8 @@
 import { useCallback, useEffect, useState } from "react";
 import { SITE, productEnquiryMessage } from "./../../lib/site";
-import { ChevronLeft, ChevronRight, Phone, TreePine, X } from "lucide-react";
+import { ChevronLeft, ChevronRight, Phone, TreePine } from "lucide-react";
 import type { Product } from "./../../types";
 import { useCurrency } from "./../../lib/currency";
-import { useFinish } from "./../../lib/finish";
 import { WhatsAppButton } from "./../../components/shared/WhatsAppButton";
 import { Badge } from "./../../components/ui/badge";
 import {
@@ -31,15 +30,12 @@ export function ProductModal({
   onOpenChange,
 }: ProductModalProps) {
   const { currency, format } = useCurrency();
-  const { finish, setFinish } = useFinish();
   const [index, setIndex] = useState(0);
-
-  useEffect(() => {
-    setIndex(0);
-  }, [product?.id]);
+  const [failedImages, setFailedImages] = useState<Set<string>>(() => new Set());
 
   const images = product?.images ?? [];
   const count = images.length;
+  const activeImage = images[index];
 
   const prev = useCallback(
     () => setIndex((i) => (i - 1 + count) % count),
@@ -71,12 +67,17 @@ export function ProductModal({
           {/* ------------------------------ Gallery ------------------------------ */}
           <div className="flex flex-col bg-cream p-4 md:p-5">
             <div className="relative aspect-[4/3] overflow-hidden rounded-lg bg-white shadow-sm">
-              {images.length > 0 ? (
+              {activeImage && !failedImages.has(activeImage) ? (
                 <img
-                  key={images[index]}
-                  src={images[index]}
+                  key={activeImage}
+                  src={activeImage}
                   alt={`${product.name} — photograph ${index + 1} of ${count}`}
-                  className="size-full object-cover"
+                  onError={() =>
+                    setFailedImages((current) =>
+                      new Set(current).add(activeImage),
+                    )
+                  }
+                  className="size-full bg-white object-contain p-2"
                 />
               ) : (
                 <div className="flex size-full flex-col items-center justify-center gap-2 text-ink-soft">
@@ -116,29 +117,37 @@ export function ProductModal({
 
             {count > 1 ? (
               <div className="mt-3 flex gap-2 overflow-x-auto pb-1">
-                {images.map((img, i) => (
-                  <button
-                    key={img + i}
-                    type="button"
-                    onClick={() => setIndex(i)}
-                    aria-label={`Show photograph ${i + 1}`}
-                    aria-current={i === index}
-                    data-testid={`gallery-thumbnail-${i}`}
-                    className={cn(
-                      "size-16 shrink-0 overflow-hidden rounded-md border-2 transition",
-                      i === index
-                        ? "border-gold ring-2 ring-gold/40"
-                        : "border-transparent opacity-70 hover:opacity-100",
-                    )}
-                  >
-                    <img
-                      src={img}
-                      alt=""
-                      loading="lazy"
-                      className="size-full object-cover"
-                    />
-                  </button>
-                ))}
+                {images.map((img, i) => {
+                  if (failedImages.has(img)) return null;
+                  return (
+                    <button
+                      key={img + i}
+                      type="button"
+                      onClick={() => setIndex(i)}
+                      aria-label={`Show photograph ${i + 1}`}
+                      aria-current={i === index}
+                      data-testid={`gallery-thumbnail-${i}`}
+                      className={cn(
+                        "size-16 shrink-0 overflow-hidden rounded-md border-2 transition",
+                        i === index
+                          ? "border-gold ring-2 ring-gold/40"
+                          : "border-transparent opacity-70 hover:opacity-100",
+                      )}
+                    >
+                      <img
+                        src={img}
+                        alt=""
+                        loading="lazy"
+                        onError={() =>
+                          setFailedImages((current) =>
+                            new Set(current).add(img),
+                          )
+                        }
+                        className="size-full bg-white object-contain p-1"
+                      />
+                    </button>
+                  );
+                })}
               </div>
             ) : null}
           </div>
@@ -222,32 +231,11 @@ export function ProductModal({
               ))}
             </dl>
 
-            {finish ? (
-              <div className="flex items-center justify-between gap-2 rounded-lg border border-gold/50 bg-accent px-3 py-2 text-sm">
-                <span className="flex items-center gap-2 font-medium text-ink">
-                  <span
-                    className="size-4 rounded-full border border-line"
-                    style={{ backgroundColor: finish.hex }}
-                    aria-hidden="true"
-                  />
-                  Finish: {finish.name}
-                </span>
-                <button
-                  type="button"
-                  onClick={() => setFinish(null)}
-                  aria-label="Remove selected finish"
-                  className="flex items-center gap-1 text-xs font-semibold text-ink-soft hover:text-forest"
-                >
-                  <X className="size-3.5" /> Remove
-                </button>
-              </div>
-            ) : null}
-
             <div className="mt-auto flex flex-col gap-2 pt-2">
               <WhatsAppButton
                 appearance="wa"
                 size="lg"
-                message={productEnquiryMessage(product, finish?.name)}
+                message={productEnquiryMessage(product)}
                 testId="modal-whatsapp-enquiry"
                 className="w-full justify-center"
               >

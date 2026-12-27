@@ -1,12 +1,10 @@
 import type {
   CurrencyDef,
   FaqItem,
-  Finish,
   Product,
   SiteConfig,
 } from "../types";
 
-import finishesData from "../content/finishes.json";
 import faqData from "../content/faq.json";
 import productsData from "../content/products.json";
 import siteData from "../content/site.json";
@@ -18,7 +16,6 @@ import siteData from "../content/site.json";
  */
 export const SITE = siteData as unknown as SiteConfig;
 export const PRODUCTS = (productsData.products as unknown as Product[]) ?? [];
-export const FINISHES = (finishesData.finishes as unknown as Finish[]) ?? [];
 export const FAQS = (faqData.faqs as unknown as FaqItem[]) ?? [];
 
 /* ------------------------------------------------------------------ */
@@ -104,26 +101,17 @@ export const GENERAL_ENQUIRY_MESSAGE =
  * "Hello, I am interested in [Product Name]. Please share more information
  * about its availability, specifications and shipping options."
  */
-export function productEnquiryMessage(
-  product: Product,
-  finishName?: string | null,
-): string {
-  let message =
+export function productEnquiryMessage(product: Product): string {
+  return (
     `Hello, I am interested in ${product.name}` +
     (product.thickness ? ` (${product.thickness})` : "") +
-    ". Please share more information about its availability, specifications and shipping options.";
-  if (finishName) {
-    message += ` Preferred finish: ${finishName}.`;
-  }
-  return message;
+    ". Please share more information about its availability, specifications and shipping options."
+  );
 }
 
-export function productEnquiryLink(
-  product: Product,
-  finishName?: string | null,
-): string {
+export function productEnquiryLink(product: Product): string {
   return waLink(
     SITE.contact.whatsappPrimaryDigits,
-    productEnquiryMessage(product, finishName),
+    productEnquiryMessage(product),
   );
 }

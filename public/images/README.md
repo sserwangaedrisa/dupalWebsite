@@ -13,7 +13,10 @@ All photography used by the site is stored here. Product and site records in
 
 ## Folders
 
-- `products/` — one file per unique Unsplash photo, `board-01.jpg` … `board-12.jpg`.
+- `products/` — product-specific photographs referenced by
+  `src/content/products.json`. Keep gallery images within the matching product
+  family, use browser-supported formats, and remove stale references when a
+  source photo is removed.
 - `home/` — `hero.jpg`, `showroom.jpg`, `international.jpg`, `quality.jpg`.
 - `about/` — `main.jpg`, `secondary.jpg`.
 - `shipping/` — `hero.jpg`.

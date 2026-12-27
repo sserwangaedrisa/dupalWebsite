@@ -2,7 +2,6 @@ import { useState } from "react";
 import { productEnquiryLink } from "./../../lib/site";
 import type { Product } from "./../../types";
 import { useCurrency } from "./../../lib/currency";
-import { useFinish } from "./../../lib/finish";
 import { WhatsAppIcon } from "./../shared/WhatsAppIcon";
 import { Badge } from "./../ui/badge";
 import { cn } from "./../../lib/utils";
@@ -24,7 +23,6 @@ function availabilityTone(availability: string): string {
 /** Marketplace product card — opens the detail modal on click/Enter. */
 export function ProductCard({ product, onOpen }: ProductCardProps) {
   const { format } = useCurrency();
-  const { finish } = useFinish();
   const [imageBroken, setImageBroken] = useState(false);
   const cover = product.images[0];
 
@@ -52,7 +50,7 @@ export function ProductCard({ product, onOpen }: ProductCardProps) {
             width={600}
             height={450}
             onError={() => setImageBroken(true)}
-            className="size-full object-cover transition-transform duration-500 group-hover:scale-105"
+            className="size-full bg-white object-contain p-2 transition-transform duration-500 group-hover:scale-[1.02]"
           />
         ) : (
           <div className="flex size-full items-center justify-center bg-cream">
@@ -66,16 +64,6 @@ export function ProductCard({ product, onOpen }: ProductCardProps) {
             {product.category}
           </Badge>
         </div>
-        {finish ? (
-          <div className="absolute bottom-3 left-3 flex items-center gap-1.5 rounded-full border border-white/40 bg-forest/85 px-2.5 py-1 text-[11px] font-semibold text-white">
-            <span
-              className="size-2.5 rounded-full border border-white/60"
-              style={{ backgroundColor: finish.hex }}
-              aria-hidden="true"
-            />
-            Finish: {finish.name}
-          </div>
-        ) : null}
       </div>
 
       <div className="flex flex-1 flex-col gap-2 p-4">
@@ -136,7 +124,7 @@ export function ProductCard({ product, onOpen }: ProductCardProps) {
               <WhatsAppIcon className="size-4" />
             </a> */}
             <a
-              href={productEnquiryLink(product, finish?.name)}
+              href={productEnquiryLink(product)}
               target="_blank"
               rel="noopener noreferrer"
               onClick={(e) => e.stopPropagation()}
