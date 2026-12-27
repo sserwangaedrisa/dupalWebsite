@@ -155,7 +155,7 @@ export default function About() {
       </section>
 
       {/* Editable placeholders — clearly marked */}
-      <section className="bg-card">
+      {/* <section className="bg-card">
         <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6">
           <SectionHeading
             overline="Company details"
@@ -177,7 +177,7 @@ export default function About() {
             ))}
           </div>
         </div>
-      </section>
+      </section> */}
 
       {/* CTA */}
       <section className="bg-forest text-white">
